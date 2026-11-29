@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-11-29T02:07:30+00:00",
+ "generated_at": "2026-11-29T10:29:02+00:00",
  "articles": [
+  {
+   "title": "The Carbon Behind the Cloud: Architecture and the Energy Cost of AI - Parametric Architecture",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UN05LaEkyNThqTk5IMUNybVI3WDN4N2NnbzlhT3VvM1BVSmdUbWlaN3Z0TG51MUxHeVV3NUlwWjJCbXMzb21xdFoya2N6MXdGd2NRS2ZHQlFQaHQ1N3F3TV8zRlFjNWVRYXlIXzAzcFdzMVZYWmtNN2hJVQ?oc=5",
+   "source": "Parametric Architecture",
+   "published_at": "2026-11-29T10:08:00+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "The Carbon Behind the Cloud: Architecture and the Energy Cost of AI Parametric Architecture",
+   "keywords": "cloud,energy",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "GS breaks ground on 30 trillion won AI data center in Donghae - Korea JoongAng Daily",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcGs4WlJfMFFLck1aV0Nqemd1SmZNZTRaaXg0bkc2a3hnMXZXQk5wUlVyaVpTRlc3VEFTSFByN0pvTG9pSG9ueGVCa1VlS3RXai0wbFNpRnRxLUUtbVp0RkVQQUE4NE5jSk8zYWFrclR6cURoWlFpQW5EN0F4NFI1SVJaSlpyRUd6LTV6OUVTYlJ2TW9KUVpERlJDVk01TmRyeXBkRnJfU0ZYU3lXWmF6TDY5NWg?oc=5",
+   "source": "Korea JoongAng Daily",
+   "published_at": "2026-11-29T08:25:24+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "GS breaks ground on 30 trillion won AI data center in Donghae Korea JoongAng Daily",
+   "keywords": "data center",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "AI data center developer Lian plans $500m IPO in London, UK",
+   "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+   "source": "DataCenterDynamics",
+   "published_at": "2026-11-29T06:00:42+00:00",
+   "collected_at": "2026-11-29T10:28:52+00:00",
+   "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+   "keywords": "data center",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Pusat data: Kerajaan Johor perlu dedah penggunaan air industri - Dr Maszlee - Suara Keadilan",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzNESjZVSkZmdjVHeGhmaEVEazZIdDJ3bHJpY0FsOG1wRGJjOTJXOVJXdTYtMVc2aUY0RDJSNXZuQWxkM3BqdG9RWDFpSDdjMEZCMGkxb3BsM2dhM29MWklWMlBIaWtkeFVNQXVLb3lkcE94bDdtYVhJRVJ4ZHNscGg1MHZmdlpBWk8tcEVabTB2bWhIYkVPUFFDcm1zNmlPQjV3WHU5cVlJZw?oc=5",
+   "source": "Suara Keadilan",
+   "published_at": "2026-11-29T04:11:27+00:00",
+   "collected_at": "2026-11-29T10:29:00+00:00",
+   "summary": "Pusat data: Kerajaan Johor perlu dedah penggunaan air industri - Dr Maszlee Suara Keadilan",
+   "keywords": "kerajaan,johor,pusat data",
+   "score": 8.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
+  },
+  {
+   "title": "Google halts construction of Belgian data centre on authorities’ order - The Sun Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTFrR0txSFFvMzR5ZGxUQm9mM2RlVlQ4TzlsT2NIVkRFNDl5bURybG1MdkRGbzF4MS03T1lwaEdCSF9ZRGZieVliMU11R0RmM1pGMUlvSHdUbG15c25MRlRmQXlSNU1qcU5iUTdINWtQM09zekJZLXdRMlpzbTRRRmowSzZkVUZGWnJ1cV9aZVlKbWZuMFMta3pXWWdxM0NZYndsYXQ3ZXpPTm1HOFVhVE9ubms5dDRpZmlsVElB?oc=5",
+   "source": "The Sun Malaysia",
+   "published_at": "2026-11-29T03:23:01+00:00",
+   "collected_at": "2026-11-29T10:28:50+00:00",
+   "summary": "Google halts construction of Belgian data centre on authorities’ order The Sun Malaysia",
+   "keywords": "malaysia,data centre,construction",
+   "score": 6.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Cisco Stock And Other AI Infrastructure Names For The Next Data Center Buildout - Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcThjYlJjMHJsOTRfMzFNSEFVWUx6VGNENjBabmRXSkRQSXIwTFY1U2VXTDNZUjdWeWtYUjhvSzN5TWtNdE92UDFMcm9GZzFHQWtlaXVHQm1aenNUQ19nSXJ4alI1X0dNSk5sTTJ2bElIRjd6cC0zTjhDQVNfRmdZQmtJeGIxeHh6aGdPSXVyblJFT3F0eWxoejh2cWhhM0FseDJtMEJWMG5tM0ZOMndpbHVWckdXcWw4ekpNcVZYdG0yZl9CQWhJ0gHMAUFVX3lxTFBZUVJNY2ctSDV6Rnh5VWFfZjV4SXRHOF8zZ0RLdlFFWDVvdzd6SHV0TnYtS2ppMGktN05wLVNTT2FNQXFaOWkwSVRPd2NPNTFzMEt0WkdXcEQzS2VEZElJd185OGJWTVJVLXhuM2FTSVlBZHN0TGZhTmRsckludFctM3pWWWxubnF3dnR5OXV2V0pYbVl4cnRjMmVjWkhVbmtROTN6WWtZc1BmOWhrMHVkZTNCRkRtaVZ3ZTVlUHR4WVhiNVl6VHl3WUNfeA?oc=5",
+   "source": "Simply Wall St",
+   "published_at": "2026-11-29T03:15:21+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "Cisco Stock And Other AI Infrastructure Names For The Next Data Center Buildout Simply Wall St",
+   "keywords": "data center,ai infrastructure",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "What Does Bloom Energy (BE) Winning A $367 Million Data Center Deal Change? - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2hTSTZTWG42a0hNZ1dRdXREZlJ1aHFjU0tHQ1pTczRWblIyQXF1V2h3YWsybllnQTJpWWhOV0ZMQU1LMXBUdGpYU08tNXJsYTNyb0p5cExmemZWRllJR2Jfa2plcnBVV3ZXYm42WjBrdFlqWFFkYmR2MzNFQkFfVzltODZOQjN6QlFxZ0dUMA?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-11-29T03:13:00+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "What Does Bloom Energy (BE) Winning A $367 Million Data Center Deal Change? Yahoo Finance",
+   "keywords": "data center,energy,deal",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "What Your C-Staff Should Know About The AI Data Center Debate - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQy0wb0x3SWE1VzZxNGNfRkRNUTFwc2tNR0c1SnFpRnUwUFI2WEhSTDZPOUlrOHVfTUlCUjFaU1FDRkJTbGZlRnE2eUFxNEtwT0dWOTNGTlZPNjdvdFVOOFMydkZHV1NZM21iemRTMklyYnVnU1RHZXRFdkJqcUc0TS0wY3pDT2lJUVpqcDVZOGhrdng3SkItc0NHclk1R0NsZDNxVUctS21FYk9mSjNURG5zaUp4SGc?oc=5",
+   "source": "Forbes",
+   "published_at": "2026-11-29T03:02:58+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "What Your C-Staff Should Know About The AI Data Center Debate Forbes",
+   "keywords": "data center",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "马来西亚柔佛州的困境：公民需求与超大规模数据中心 - IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPbWl6NHFEdFk1SnQxT0loVmNTQ2xvV3poMmlwWFEzN0xRZkNsUE5mV1M3VUJ5Zy1ReEdPQnJ2ZjJjR0JKQXQ3cXRSWVJoaU5kSWFCWWxydjJFQjRkVkFLQzVFZDVGd2RhSkg3WXdfUjlYRTNGNncwQ3A4aWtybHFjdnRta3puNS1VdnlWeml3bmtEeEZOSVItZWF3NldsWW1sTEsxUDZsbXRSR2hmVWFMUWpXZ1Mtcnp5Z2pUd0hkUUh0dmE3MzluVXBMeGdjSUtUYm94NFRBenJwMUhkem1rSk0yNDZGR3pVZ3p5TjFRWFdzS054cURHWXdPSmRvQ0xTRGxEcTgxcXJLV1dMLU5GNHhqRDYwTDlTUG9wR2d2b2FDUUtOa0NvcDVfek9sR1FMSFFPWEpOMHhHQXpBaHd4V3lDcmtOR2cxNXZ6Z2RCSGJ6bTd6dmQ4ZmNMZHNtS1B1alFXM01LVC1JS0U?oc=5",
+   "source": "IDNFinancials",
+   "published_at": "2026-11-29T01:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:55+00:00",
+   "summary": "马来西亚柔佛州的困境：公民需求与超大规模数据中心 IDNFinancials",
+   "keywords": "马来西亚,柔佛,数据中心",
+   "score": 8.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
+  },
   {
    "title": "Hong Kong trades data center megawatts for AI capital power - Asia Times",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWQ4U2FKMU1CSlhJSU5MNVU4YkhDZXgzRDBSZDVvUWQ2VlVMSHRqVlNOWFlhN2dvQW1kcGYwVVFzNE9kZjNvaHpsRkdmbGZfZzM3QzYzQ0tNeXFMZ25VbVBzdTVOSDVZOXBmU2ZRM2oyRHp2cURvUElIZEFCNC1UcVVTZHMxdEQ3UzY2c1dpMHFnUk96?oc=5",
@@ -248,6 +374,20 @@
    "summary": "Google plans to rent more AI computing power fr... Pluang",
    "keywords": "power",
    "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "The data center bottleneck is electricity - Observatorio Blockchain",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmFzWURiYm5ISGVXUGRwNEM5R09CZHdRSmpDWmp1SURjbWZZU295amFDQXJibndaVHpnZDhic2hHajdUS05OYmVnTTFHSFZhQkxRdlctblNvNzJ4MTBvRzVoaWNaaUxWT1EtQ3FWaGNLOWlqeWRqeFdaU3JvM0ZFcjdvTHNuejhESmt4MHB3?oc=5",
+   "source": "Observatorio Blockchain",
+   "published_at": "2026-11-28T10:00:29+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "The data center bottleneck is electricity Observatorio Blockchain",
+   "keywords": "data center,electricity",
+   "score": 4.0,
    "read": 0,
    "notified": 0,
    "topic": "ai",
@@ -1996,6 +2136,20 @@
    "published_at": "2026-11-27T04:25:54+00:00",
    "collected_at": "2026-11-27T12:27:53+00:00",
    "summary": "柔州议会｜柔大臣派定心丸 不为数据中心牺牲人民福祉 China Press",
+   "keywords": "数据中心",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
+  },
+  {
+   "title": "柔州议会｜柔大臣派定心丸 不为数据中心牺牲人民福祉 - johor.chinapress.com.my",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWDFkQ20taHhZWHNpR0pQWHhNQ1VFeE9FREFZU0Vpc2FpRVFqTFRsNTZTNGVlVTVDZGxfZVlEN210cnJSRjFWb1p1dDJuV0JWOGoxRw?oc=5",
+   "source": "johor.chinapress.com.my",
+   "published_at": "2026-11-27T04:25:54+00:00",
+   "collected_at": "2026-11-29T10:28:55+00:00",
+   "summary": "柔州议会｜柔大臣派定心丸 不为数据中心牺牲人民福祉 johor.chinapress.com.my",
    "keywords": "数据中心",
    "score": 2.0,
    "read": 0,
@@ -5014,6 +5168,20 @@
    "language": "en"
   },
   {
+   "title": "Anthropic and the AI power boom: Defiance Investments sees infrastructure opportunities - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUdienRmY19zTVB2ZWpOLWlpUGFscjgtam1HY1RsTTJTUGRjc1Q2Zk5CcTdHVW1FWk9Bd280VEc0ZFVBalgyTGJYeG5lb0RyOUYxcW9QQ05fTlZ2TkpCbzIwVW5OdmI4T1p4aFNMWlRvcWlVaWlWQzd4ZzRSV1VJRU5xTUZjZw?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-11-25T16:34:31+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "Anthropic and the AI power boom: Defiance Investments sees infrastructure opportunities Yahoo Finance",
+   "keywords": "power",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "Ohio regulators approve up to 800MW gas plant set to power EdgeConneX data center in Pickaway County",
    "url": "https://www.datacenterdynamics.com/en/news/ohio-regulators-approve-up-to-800mw-gas-plant-set-to-power-edgeconnex-data-center-in-pickaway-county/",
    "source": "DataCenterDynamics",
@@ -5062,6 +5230,20 @@
    "published_at": "2026-11-25T16:01:00+00:00",
    "collected_at": "2026-11-26T00:24:08+00:00",
    "summary": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs Bloomberg",
+   "keywords": "data center",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzBLOEdxVEtoZ2Z4Q0I3ZXBNTXZDV2FwckpNNjJIaVVqZWlBM25XUVdabFlsNWVYZ0hUY2pwU1AyY0dHZUwyZ0JGTGo4clRnMDl5a0tweEFtdzJNWWNCRlZZWXU3bmtXMEZvNDZEMEhSNUI0ei1mNThRaXlkVmpMUnJZSjZsLV9qOVZVbDFHeG82dXJyblBjdi1MbWk?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-11-25T16:01:00+00:00",
+   "collected_at": "2026-11-29T10:28:50+00:00",
+   "summary": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs Yahoo Finance",
    "keywords": "data center",
    "score": 2.0,
    "read": 0,
@@ -9954,6 +10136,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "4天连夺2项数据中心合约 KJTS订单总值1.16亿 - e南洋",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBocWxNcWVDVkVkUUZwaUR3UFJzRkRENE5yOTJTSllMeEFSSE5OT0lSSTIyV2VCa1NUUnJGM3dXY21PM1EybXBwWUdabzdNd3E2RGtjXzdYY2l4eDcwSS00bzNZbw?oc=5",
+   "source": "e南洋",
+   "published_at": "2026-11-23T11:54:53+00:00",
+   "collected_at": "2026-11-29T10:28:55+00:00",
+   "summary": "4天连夺2项数据中心合约 KJTS订单总值1.16亿 e南洋",
+   "keywords": "数据中心",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
   },
   {
    "title": "Can NVT's Modular Cooling Solutions Capture AI Infrastructure Demand? - TradingView",
@@ -39342,6 +39538,20 @@
    "language": "en"
   },
   {
+   "title": "佐哈里:须自付电网建设费 数据中心用电不享优惠 - e南洋",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aRzJadUxFYnpSWnhxdXM0cFVGVExiUVNJc2pxOVlaZVliRXdZLWJMUklGSjhrNWRiYVcxbFlmdDVUNW53Vm5wS0taSkpDcVpKY1QxVTNuZUluQ3VhdXJJNTF5Yw?oc=5",
+   "source": "e南洋",
+   "published_at": "2026-11-10T08:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:55+00:00",
+   "summary": "佐哈里:须自付电网建设费 数据中心用电不享优惠 e南洋",
+   "keywords": "数据中心,电网,建设",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
+  },
+  {
    "title": "Infineon boosts AI sales outlook due to data centre growth plans - The Edge Malaysia",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSV3hiT2t0cnJWWG5IZUFvbWJUdmtLUWpHc0lLTFlEZjVyeWs3ZFBxSW9HUDNwVE1mWVQ1YXI5bXo5VzdDT0d3WTFFQmxWSXRS?oc=5",
    "source": "The Edge Malaysia",
@@ -51870,6 +52080,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "zh"
+  },
+  {
+   "title": "JAG Sasar Pertumbuhan Dalam Sektor Kitar Semula Sisa Pusat Data, Panel Solar Dan Bateri EV - BernamaBiz",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xc3dhZFc3VGU1LWcyWkpodHB1S3JkYWpqVHUyU3J1bWdTcTUySU1VdXhpUFhkWG5TdTJKeG1NZHd1eHdsV21DdzdhanRfY09LNmJfdW1oVEk?oc=5",
+   "source": "BernamaBiz",
+   "published_at": "2026-11-04T08:00:00+00:00",
+   "collected_at": "2026-11-29T10:29:01+00:00",
+   "summary": "JAG Sasar Pertumbuhan Dalam Sektor Kitar Semula Sisa Pusat Data, Panel Solar Dan Bateri EV BernamaBiz",
+   "keywords": "pusat data",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
   },
   {
    "title": "TNB sees additional 9,000MW electricity demand over next five years - The Malaysian Reserve",
@@ -105394,6 +105618,20 @@
    "language": "en"
   },
   {
+   "title": "US Data Center Power Gap Widens to 57 GW; Value of Powering Up a Year Early Soars to $4.50 per Watt - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0WV9Camo4TFpZcmhnM0ZnQl9QXzdQT3dXWVdrLU0xbmVKZFRMaUV6a0tHQS1OS3F4aC1wWEtTbEQ2MHBTeTEtOTBTSWlJUEp2UWNmZkxGXzNLNHRlaVBhY05kZ0xnaVZqaFoyOHVsdXgzTHF4ekE?oc=5",
+   "source": "BigGo Finance",
+   "published_at": "2026-09-22T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "US Data Center Power Gap Widens to 57 GW; Value of Powering Up a Year Early Soars to $4.50 per Watt BigGo Finance",
+   "keywords": "data center,power",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "Aolani and NVIDIA plan 22,000-GPU AI infrastructure expansion in Southeast Asia - TNGlobal",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVdHQUxOdnI0X2JJSDhnWGd2cmNELXRIRmZoQmw2OXBqdExIZTdRVF9tR0RMQUVBZmxrb1dXbmlHTnhFWG1zbmFLRllWVjFiMjRTbExOdU1RNDl2N2hJaGNCMHZBT3lHdVJTNGZ2S3AtQzhMS01pcFE1QmZSak1OZGY4TFBaWEpna25ia2FiSi1rRFZLRE1j?oc=5",
    "source": "TNGlobal",
@@ -113764,6 +114002,20 @@
    "notified": 0,
    "topic": "solar",
    "language": "en"
+  },
+  {
+   "title": "跨界协同新突破 | 林洋能源与马来西亚沙捞越SMD达成战略合作 - 碳索储能网",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VEtRRkx6LWVoQjJ6QmNFNnAwV3VLMGY3VFhTQzlEbWhieGV2VEZRWmpoZ25CZjdVUkNyd0RuNFlqOGp3aG5sQlBWSnFOdjNxZC15STk1dDloaTJMRmxn?oc=5",
+   "source": "碳索储能网",
+   "published_at": "2026-08-17T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:35+00:00",
+   "summary": "跨界协同新突破 | 林洋能源与马来西亚沙捞越SMD达成战略合作 碳索储能网",
+   "keywords": "马来西亚,储能",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "zh"
   },
   {
    "title": "STT GDC Secures USD 1.37 Billion Green Financing for Johor Data Centre Campus - The Fast Mode",
@@ -131112,6 +131364,20 @@
    "language": "en"
   },
   {
+   "title": "Managing power volatility in AI data centers: The critical role of energy storage - Roland Berger",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTJvWl84ekZONzVCWG00bU82TnlnQkMtR1NIZ0xuT0h5QUFXdUxWaDhmcm4tVUxUZUxGcTRSZVhNbF9hSWNPUE9nTmY3Vl9iNWxRUzBwZlEwRzdNVlVQUG5yVlJGRms0SUpNZi1xNlZoYU1PWWtSVUVsdHZfcnRFcThkbDladm4zRFk0clRYNFpXTVdCem5vWTdnM29YWC1ORU5fVFpBSE9PM2l5dnVzNEozek5pMlBrUHRBdWZlZUFzdEhESEZYQUE0SzlURFk?oc=5",
+   "source": "Roland Berger",
+   "published_at": "2026-04-20T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "Managing power volatility in AI data centers: The critical role of energy storage Roland Berger",
+   "keywords": "power,energy",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "翠绿太阳能有望从马来西亚的太阳能ATAP计划中受益 - Moomoo",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkRfOUZ1ZlFibFlSaWxaNDd0NDZja21SbS0xQVlYTlhOQWFIazFwVEpRTlU0R0RmSEFub2xGcURrODF2RUpON3hKdDRHUVh1SlJNZlJTRVBHTC0zbHdRY0lzMzZzRlJHcFJWMU81TS1RWEZnSUI1bmZ5X2FtVi1KQmRrVE5JOHlUNEtfc1NPVUNPY1R0Mnlxc3AzSnk3MkJsUlNVVzJ6UnFJYTNPel9HeW1IR1NSOGRL?oc=5",
    "source": "Moomoo",
@@ -142354,6 +142620,20 @@
    "language": "ms"
   },
   {
+   "title": "Accessing regional opportunities: How S'pore investors can tap Sarawak's green energy and other growth sectors - The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHh6MGwwQUJLak5nM1hQSVBsUjRaX1NreUlLbGJEeHQwWG10dlBVMm5ma3dmUlpyRkktcjVBZTBXYnRUTkVfS1JDZl9IdExKN3FFSmladEZDdUZKcG94NE5CWkNaNElRN2p6V3haNEdoTl9ZemY5RmhMOFMyaUJnRG1fcmkxTVBtbHJjSHp6bXRXVmVEbGtyUmVQQWtqWlJZdnFqTXhiODM0dUhXTkFTWWY2c2YtcDBodEU3X2hnV3hndw?oc=5",
+   "source": "The Business Times",
+   "published_at": "2025-09-18T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "Accessing regional opportunities: How S'pore investors can tap Sarawak's green energy and other growth sectors The Business Times",
+   "keywords": "sarawak,energy",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "Nvidia to invest £11bn in UK AI with Europe's largest GPU cluster by 2026 - Business Live",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGlRU2pCdmotbzZfVXZyZ2xMV2t0ajYyOHFhWGNEb1NZNDlabmhpaGxYeVRUTGRmLWwwbGFUbndac21iRHNDWlZmbGJZUkJscDNMZm5ZTlotRWtoa0l2SzJLLUJOWW9BTFpJXzFkczZwcEF4a1ZUVmlVbWlXcXJjMXVn0gGHAUFVX3lxTE5xSVY4U3l6c1ZfWmtoVFZvRjlDb3YzQlNDbTJEYXpTV1RnbnBfaFhFWXZ6OGc1TjNKRC1kbnZ2S0t6bzBwRjZXeUlsNk9TUFV0NHN1UlhTYUtlU0QwX3F2dE5NSDU2U2NYbDhHRDJTeFJUNmNxUWtZbGdGRGZYQlVvZEJZY1JLNA?oc=5",
    "source": "Business Live",
@@ -144381,6 +144661,20 @@
    "read": 0,
    "notified": 0,
    "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Trump tariffs jolt Malaysia, disrupting solar exports, China trade ties - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcy1DRDJITmJRb2xRUkpOX3psbGlKN3NwY2hhZHd2bE1OTjUwY21aRmxPMV94M0JEQUVfZXJ5LUhHRFdISjZ0OE1BOEc1SWRuUU9oQVBJeWRLQzE5R05IN0E0RFYxcW5fVVN0S0xaa2k3dTI1T3NnOVNGYmVycW0yVldLVzM2U05SbXZhRFA5MGRDd29rMFhvNjlEZ2RuQXZwSEdnM0RGVDdUTlgtV3BYam9SajhiU2lIY0NGQTRWeVNQUHJSaFFIZWQySXRtQTDSAdQBQVVfeXFMTjRkc3hESmhTeGo3SUFZQ1A5UDB1TTZ2V0szaEhWQUVvZGlXd0FONWY0NnpoQm5wanVLMzY2cndlenBKWllkNUdmTWRsdnAycS1xZUh2UzNRQmtLMXF3dW5SUUphNzVjcEpGclVseHVZczFnS0xXRDVVYVZtaTR1RkZLbXhwcTdVRlJGc2wxWjBRTl8tcGI5U1lVOVdobEFidWtZN01YUG5xNGRZQ1FkZVRkMGJYLU1xVU5DTFZhTDQ5azBLQjlBTmtyeDlQMzUwbHp0MVI?oc=5",
+   "source": "Business Standard",
+   "published_at": "2025-08-04T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:31+00:00",
+   "summary": "Trump tariffs jolt Malaysia, disrupting solar exports, China trade ties Business Standard",
+   "keywords": "malaysia,solar",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
    "language": "en"
   },
   {
@@ -146520,6 +146814,20 @@
    "summary": "NVIDIA to help build Sweden’s largest enterprise AI supercomputer Interesting Engineering",
    "keywords": "supercomputer",
    "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Nvidia partners with Swedish Business Consortium for GB300 supercomputer - Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREpMR1ZKRGtkUGpHMWlkQmI1R3lDVURQME1uNHVzdENlZXZKNjZxT3hJQmRVeDlJa0hNU3lfOVMtVUpDYktweF8wWTJaeVBLQXM3U1diNUtwdGFLMGxQNDg0eTQ0WWp4djdzb1JxaF9NRXNHOGFHbEpUWmF2bEl3ZWFOek1xOVlOcG9STzQxRlpRcVZGejhRN0VETkE3MmwyOFpobDdrMlhrWlhteGdkY2JXazRsTlhmNDN3MEgxVDJSQQ?oc=5",
+   "source": "Data Center Dynamics",
+   "published_at": "2025-05-27T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:51+00:00",
+   "summary": "Nvidia partners with Swedish Business Consortium for GB300 supercomputer Data Center Dynamics",
+   "keywords": "data center,supercomputer",
+   "score": 4.0,
    "read": 0,
    "notified": 0,
    "topic": "ai",
@@ -150737,6 +151045,20 @@
    "read": 0,
    "notified": 0,
    "topic": "solar",
+   "language": "zh"
+  },
+  {
+   "title": "马来西亚：全球AI巨头建设海外数据中心的重镇——兼谈“亿能电力中标字节马来西亚数据中心”里程碑意义 - 雪球",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82bktVendyZ2NfVDNyLVdRTnRESkU2aGljd1E3VFlfOGt6ZjhISFN2UFF1eWNmaW5obnZJeXp6WE43dUFHR3ZhRU9YWHVFWFRB?oc=5",
+   "source": "雪球",
+   "published_at": "2024-12-19T08:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:54+00:00",
+   "summary": "马来西亚：全球AI巨头建设海外数据中心的重镇——兼谈“亿能电力中标字节马来西亚数据中心”里程碑意义 雪球",
+   "keywords": "马来西亚,数据中心,电力,建设",
+   "score": 8.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
    "language": "zh"
   },
   {
@@ -163018,6 +163340,20 @@
    "language": "ms"
   },
   {
+   "title": "JAG, RH Silver sign agreement for large-scale solar bid process - The Malaysian Reserve",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYlBPLXVhbVAwZWpvMHZsNjNFWHNkcDVjSkhDc2lndmdjVWt5RmhFUUplYUo3d3JzbHlIdHd5cGRZQ2ZOS1hCaXBPOVNUdjRhUmQ3QmZ5TWFSNzZycV9fOG9YWTVpVXlGRS11bmdJYmszdzYxZW9SN1h0N2VNSHZ0SnJOSnZsMTQwWHE1WjJLSktVTFZFNjVLc0s1aE14SFpzUWU5WmROVnBTZw?oc=5",
+   "source": "The Malaysian Reserve",
+   "published_at": "2020-08-07T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:31+00:00",
+   "summary": "JAG, RH Silver sign agreement for large-scale solar bid process The Malaysian Reserve",
+   "keywords": "malaysian,solar,large-scale solar,bid",
+   "score": 8.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "en"
+  },
+  {
    "title": "Mahdzir Khalid minta 20 peratus daripada projek solar RM1.25 bilion - Saksi - Astro Awani",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3U5VzlkSHkxT2YyWFBtTlRtRXRma2daRmlNYnZOX01aempnTzJkb2VBM3YyeFM5cDM5M1dNMXBXUXdnblhndXloRjE3UzJxN09ldFduOEZ2VXpHNVhHLXZGc0hnMGRjSE93NWNXXy16OWtrSmtwWi1qd19ycnFuQjZvZVgyZktPdnVTakJJMmJ5QWJfV1RuNTFjN2taSUIxYnYxN3FRVzFHMThDZzBaVW9QdmhvXy1SVER3a0JVWQ?oc=5",
    "source": "Astro Awani",
@@ -164178,6 +164514,20 @@
    "notified": 0,
    "topic": "solar",
    "language": "en"
+  },
+  {
+   "title": "Projek solar terbesar - Harian Metro",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xNUpjdmpQelpaV1BIZUJlM1FNOXhQYlpyZTZ4SGVqcEZpMUZIYTBPWWluTHBqUHRzeFhpRUxSU0w0UUhyVWo3WHBGdW1ZRzV5akMybll0dlB1NVU1OTU0YTl2UmFNN0U2aERkTVZqTjdjcUVIQWVhLdIBfkFVX3lxTE9FOWZnZW95OUw1ak9ma1ZxakR1MnZ2TkhqV0JObXJtVVJiamo5WW8xRXBLOHphNzR3YWdsdm9zRXphbjhfME9jODU0blhjSzlZLTZNRkNoMW9OaGFWRzM3bU9rblI1aDZUVkN1NDRhMjZuUldTOHFINFhjWVRTdw?oc=5",
+   "source": "Harian Metro",
+   "published_at": "2017-09-14T07:00:00+00:00",
+   "collected_at": "2026-11-29T10:28:42+00:00",
+   "summary": "Projek solar terbesar Harian Metro",
+   "keywords": "solar",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "ms"
   },
   {
    "title": "Inovasi optimum penjanaan tenaga solar - Berita Harian",
