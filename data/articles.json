@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-24T03:20:04+00:00",
+ "generated_at": "2026-12-24T11:32:46+00:00",
  "articles": [
+  {
+   "title": "Capital-guzzling computing power, the unstoppable high-stakes game: ByteDance's 40 billion bold bet on Brazil - 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBb0tpbWlVbkxCS05jM3VGVHlGNGRyVVVaeVBuN21Sc1B6YVJHOUVVNkY2NDBsVW1scXNWaWxmcmtNUEZJTVFlSjZ1X1J3cVZhT3gw?oc=5",
+   "source": "36Kr",
+   "published_at": "2026-12-24T11:22:43+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "Capital-guzzling computing power, the unstoppable high-stakes game: ByteDance's 40 billion bold bet on Brazil 36Kr",
+   "keywords": "power",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Out now: The End of Year Supplement 2026",
+   "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
+   "source": "DataCenterDynamics",
+   "published_at": "2026-12-24T10:41:00+00:00",
+   "collected_at": "2026-12-24T11:32:33+00:00",
+   "summary": "Reflecting on a tumultuous 12 months for the data center sector",
+   "keywords": "data center",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand - Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakZYVjllTnRCRkZsSVJPOGd5bFZkblVuT0t6SGhucHY1S2g3cUhFR21NY0MxU0YxOGVPU0FHelVtaDdUMG1HdVF0MHpHMDhJRkRyTW5uVllYUFB6MGJ2U1Fna3BvdkJ3TlRLNS16SUNDZ1dodXQ4Zlg1SlZJWlVMTzhadnFzQ01NeEFKQl90MlMtcmJ5a1VReGdSbzRhNFYzNTlvM0VjOGktcGJhbTZ6Q243Z3N5RWd3UjJ5OVRHSzRpWDNC?oc=5",
+   "source": "Data Center Dynamics",
+   "published_at": "2026-12-24T09:29:20+00:00",
+   "collected_at": "2026-12-24T11:32:33+00:00",
+   "summary": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand Data Center Dynamics",
+   "keywords": "data center,capacity",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+   "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+   "source": "DataCenterDynamics",
+   "published_at": "2026-12-24T09:23:00+00:00",
+   "collected_at": "2026-12-24T11:32:33+00:00",
+   "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
+   "keywords": "data center,capacity",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Google Cloud peels back the layers of its record-breaking US$15bil Malaysia investment - Digital News Asia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekp2ekIxSGJpekczc2JfY1pnY1d3N2hxQmpRX1JxNlJ6RGxPT0pRNmZNdUFFVjZiQk1uX1ZLRGVpVG52UGJhem4zaV9zMXZqZlpZb3NDRlBzSXN0NXZITHRCaWcyUDc1TmRTbDlaazlPZWVldW51ajNnU0pfbWJFd3YwX0ZpR25ZbzU2RWtuNnlGTWlpeElBUVpYZ0VsbnpNWUszNURFUW1jY3pKcWFHOFJUZEdMOFVIM0QwcQ?oc=5",
+   "source": "Digital News Asia",
+   "published_at": "2026-12-24T08:16:13+00:00",
+   "collected_at": "2026-12-24T11:32:30+00:00",
+   "summary": "Google Cloud peels back the layers of its record-breaking US$15bil Malaysia investment Digital News Asia",
+   "keywords": "malaysia,cloud,investment",
+   "score": 6.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Data center safety: AI infrastructure risks - Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBSV25XQnV2REtzQTdpMmo3Yjk4UUhSNkE4X1RxSnBZd2JHQUp3cDNzM1BTQ21qb3hsUXpJbER3MllrSFFwby1PdkxkdEU4bFZFRGNJZTJLdkpYYVZISXE2cHpSR0VYUTVlU1BBVnJRNXUyZFYtZ3U0bHJ6TGV1bkhDdHhxNklVV0JGNFhfSXhFanhlVEotWQ?oc=5",
+   "source": "Data Center Dynamics",
+   "published_at": "2026-12-24T08:07:45+00:00",
+   "collected_at": "2026-12-24T11:32:31+00:00",
+   "summary": "Data center safety: AI infrastructure risks Data Center Dynamics",
+   "keywords": "data center,ai infrastructure",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNFJMQ1JFRXRmOXFUS3phMVg3MXMzQkNELXhiNENJdkVVZzdvZjN4WXc3NlJwdG5EVC1nT2pPWWctMVFaTzFmYlczXzVBWmFSYXBPUHZMTmNsSHlLeDM0aEVwMFlpQXFOay02aE9wMVhZY0d1MWk2LXdpZVU2ckRSTk53SXBqMGNUenJjTFhCVUxjSHJhTDZ2SXJvRDI2al9ZMFNxRXR2NlMyVWZKc2VIMk5wa1BkeEE2QTRoTnh0cHBiWXZmRXdQR1J0UkJ1NWlTZk40ZExKcmVlYnRKTWlyRWxqN05iV2Z1YTRmaUNjYmF3dVQ0ODdfaVlOa2JDMk5naWNRUng5c9IBjAJBVV95cUxNN3Q3Q1dvX09RQmVxRkxRVUczWWhlQy0zS3NzY1lldGpMZ3BQMkdSR2JtSDd1OGFJNkhrYTQ0cVg0MDlCODB3cTFLQ1kwYlh0VHpRbmZlRzctbWx1TUwteTFrdXZISzVYVkItVzlBNUdIclY5WkxFcV9FNElYOC1mQ3dmR2dpaGpGM29EMWVBMEV6eWNvdFRfS1hKMzgtTl80cW1fTE44MFh4Z0JBZXduUjFyZHdEdDBBNUdYXzBuc0Y2RXpYaDIzc1o1ZzdrcG5JaUxiR19IWWpNendob0YxUEZVc1UyQkMwbTQxTi1WZ0NhTjA3eGJUQU1YZ25fMGoySWZhR1FhTVpWaDNF?oc=5",
+   "source": "The Economic Times",
+   "published_at": "2026-12-24T07:08:47+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley The Economic Times",
+   "keywords": "ai infrastructure,funding",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Opinion: The cloud has a footprint: Malaysia’s data centre choice - KLSE Screener",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnpCcUVWYXBoRGV6eFlxUEVyVWdtMXhoQk4wSXpRLThXYTd2ejBsdDhJcjBKY2tVajdEVV9wd1NZWXhhWkNfMmtEVHEtVUlIaEsybXk4TEJCMmlQa19pR01TaGVOUHpOZmUtRmR3QjVHWndlV2lScTU0M2RrcmZJajJDTDhvVGJiVjJGQlhSM1dwQl80a2p2dUhVSm51NUFfU25NZE5Oa1ZZa00tYVBnZHNYdw?oc=5",
+   "source": "KLSE Screener",
+   "published_at": "2026-12-24T06:30:55+00:00",
+   "collected_at": "2026-12-24T11:32:30+00:00",
+   "summary": "Opinion: The cloud has a footprint: Malaysia’s data centre choice KLSE Screener",
+   "keywords": "malaysia,data centre,cloud",
+   "score": 7.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "US Chip Restrictions Unlikely To Dampen Malaysia’s Electricity Demand - PenangToday",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYVJQRTYxRHczVzItaVFCbTl1Nm5obTlZdFc0TUNlWEFpS05tNjZlaUlBVjNxS19ENVBZbzVSeHpwUWFWOWRXZ3NpTGR1NDB1Q0c4QV9vNHlSRXRGUzAtUVgwWlY4dHFUX2Q4T0FWcDNxbmRUc2dzU2pjYngzQ3Rrakx1djV6X3ZzcHVZUXFEVHl6ckNmTXFFT0RaY2dra1h0eEN6NVpGdlFuMEk?oc=5",
+   "source": "PenangToday",
+   "published_at": "2026-12-24T06:05:06+00:00",
+   "collected_at": "2026-12-24T11:32:30+00:00",
+   "summary": "US Chip Restrictions Unlikely To Dampen Malaysia’s Electricity Demand PenangToday",
+   "keywords": "malaysia,electricity",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices - EE Times Asia",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRV93Q29PbE91QUJxaFRTdklZMG53dlFuZDhMaDJBbkQ5X3lBa2NONVFlRU9mQmw1cXZTMVBQOXhiR3kwTzBjaHd5bGEtOHpLZ0k3VG5VQ1kwUFd3QnBnVEZKTzVVcXc5QUQ5UkJhaGJrNV9ob0JYczRXVDd0X3N2V3lKWUJfSU83NkdjY1h3VF9rT3FsZWlmMEg2ckp0NXlEVTk3N05YN2FfMDNFd0ZMRFhTU2RQdXdtTGRsUHpMWXI?oc=5",
+   "source": "EE Times Asia",
+   "published_at": "2026-12-24T04:14:23+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices EE Times Asia",
+   "keywords": "ai infrastructure",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "LS ELECTRIC Tops $500 Million in Cumulative Orders With Bloom Energy - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MOW1Pd0ZsVlFySWNORklMNXFHZWtfcXNvTUtvc0NpbzFKSzNKbGNTX0NHbUZWU3R2OXVjSTA2eUhMZ3YydnVjYXdJUjRQSE8tVUtN?oc=5",
+   "source": "매일경제",
+   "published_at": "2026-12-24T03:30:24+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "LS ELECTRIC Tops $500 Million in Cumulative Orders With Bloom Energy 매일경제",
+   "keywords": "energy",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
   {
    "title": "Bloom Energy’s AI data-center demand lifted thi... - Pluang",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDhjS1VwRERwc2xobE83WGp4ajlueTVnRWlhS280emRvZE84WUIzTmMybHFUc1dBdHlsUktjZXJrLUJSWmZQdWdQMC1fMHo0M2tpdnVfenNkdlNwaFVsMmpCZVVTenB2akliejdWbEh4TThiY1FRVkVVVGRRTEZuNzlKcy1hRFBzWkhEakl6UnRhdHdhQ1lJeA?oc=5",
@@ -16,6 +170,20 @@
    "language": "en"
   },
   {
+   "title": "砂能源NEM补贴计划落幕 太阳能申请逾15兆瓦超标 - SOLARZOOM",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVHZ3cGNfWEJQVkJmVXdxUktzbDVuV0JxMkx2TXFVZi1YbWxYRGZoaUN6RGk3bGFIZE8zUkNjdVBKNUxLaE5Odmh1YjBJRXlKZWQyOUtqakhYQTA?oc=5",
+   "source": "SOLARZOOM",
+   "published_at": "2026-12-24T02:27:58+00:00",
+   "collected_at": "2026-12-24T11:32:14+00:00",
+   "summary": "砂能源NEM补贴计划落幕 太阳能申请逾15兆瓦超标 SOLARZOOM",
+   "keywords": "太阳能,补贴,nem",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "zh"
+  },
+  {
    "title": "AI and energy infrastructure: The challenge for small businesses to take off. - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFExbkFSMlhIN1d5cHVEemtfTF80em05QnpuZGswUkJQc0pmc2E2NFlXMlZrakRpd3NMSzREc1JrOG1rcUp0WS03bFlObm9EQjZtcVlIVmhPbVduVWNmNHc4R2V3VGRIaVFwZzViQkZTMUhHaVhKLWp1OW9mLUJwLXV1WXItMDNpSXBaak9uZDJmdGUyM3ZHbg?oc=5",
    "source": "Vietnam.vn",
@@ -28,6 +196,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "报告：马国数据中心2050年发电用地 或须增一个新加坡面积土地 - SOLARZOOM",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wbjNhVTV2UjdQN3ZleE1DWU13dHJxQ01naU1WV0NUVVRScjM0TGpLbThZZ3EzLXpKdDQ0aklKWURWOFdOQ2NBUWRWNmRDcGZJQk9MWUU3Yw?oc=5",
+   "source": "SOLARZOOM",
+   "published_at": "2026-12-24T02:04:16+00:00",
+   "collected_at": "2026-12-24T11:32:36+00:00",
+   "summary": "报告：马国数据中心2050年发电用地 或须增一个新加坡面积土地 SOLARZOOM",
+   "keywords": "马国,数据中心,2050",
+   "score": 6.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
   },
   {
    "title": "AI boom could push global data center power demand to 950 TWh by 2030 - Báo VietNamNet",
@@ -100,6 +282,20 @@
    "language": "en"
   },
   {
+   "title": "Amazon Stock Forecast: Could Nuclear Energy Help AMZN Reach $350 in 2027? - Coinpaper",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUF6eXp3VHJxOHI2R1F2RTNIWXBHWW1iQjNrTzRoRDNqb3ZPUDA4MUt6U3djd3c5QTROLUxfQmszS3NSNDNiUG9ObkJxVC1NNFNHVk13cjZ0MTVwNFBHLUdZaDlwRUdxdGQ0aTZUcDdlbDJXMlVFbV9NT0p1VmtYTU1JZ0xEbmU4bG10R0RocUYyd3ZDWHRsWHoxSFoxbnM?oc=5",
+   "source": "Coinpaper",
+   "published_at": "2026-12-23T22:27:37+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "Amazon Stock Forecast: Could Nuclear Energy Help AMZN Reach $350 in 2027? Coinpaper",
+   "keywords": "energy,nuclear",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "PJM Grid Faces Power Shortfall As Data Center Demand Grows - Bisnow",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUndEUXc0ay1uODVTVU5YdmVfa3lxdzhjcml3TE1YbkkxMkc4MDRtUzhvVEFsSWVjX2Y2dFNDQWNnQXJjdm5ZWi0wODBvSk9JYnpzcERxaG1BOGUxbnFjU2dEeWs4LUd1TUxfOVdkRnlPZHVmbkwxQWltdl9NMlFVOEN1SXZRYnpyNjQtMzJMTGE1UEl5YXNpeE1ZQVBWY1I0a1NfWmZYZXRSTEdsTjVRNy0zUTdTc0ZNaHFtNU9nUW5adVYwZXEyYlVObXhaLVZJOGRTQUln?oc=5",
    "source": "Bisnow",
@@ -140,6 +336,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "Dengan ledakan AI, pusat data boleh menggunakan 950 bilion kWh elektrik di seluruh dunia menjelang 2030. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUdZa0Q0ZXFGWnlSMk1oUGZKQTh5alNpVWZ4QjdQSVg2NDhMNzhkZ2F2b18zSW5XRWxoTDJUbVBqVlR5d0psOVlLNkJYYWR3UlJnZVhxQmVSQkpTT05lTXJCTjFnbmJvZ1NUUU9yYVo2b2ZVVDVrZzlwWUlpaHJRWjF5dGhQU2pPQ0FVT3Z1RHpNeHBJQ09FdUdJZ3dEVEdsRlE?oc=5",
+   "source": "Vietnam.vn",
+   "published_at": "2026-12-23T18:54:32+00:00",
+   "collected_at": "2026-12-24T11:32:45+00:00",
+   "summary": "Dengan ledakan AI, pusat data boleh menggunakan 950 bilion kWh elektrik di seluruh dunia menjelang 2030. Vietnam.vn",
+   "keywords": "pusat data,elektrik,2030",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
   },
   {
    "title": "Malaysia reviews power demand from data centre projects - Digital Watch Observatory",
@@ -266,6 +476,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "Melabur dalam infrastruktur AI: Kebimbangan tentang kekurangan dana dan kapasiti berlebihan. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbzkyb2l2Y1A1NjF0Sko1ZUE2cmc0UDdjM3NTbFc1N0E5ZlhXSmpNa3UtcFJSSmE5X3VycTVzTXZ5ZUFTUFZDNXBuaFktUjE2WFV6bkdmeWtzdUtNMkg4SW9iejZCMjJlSkRNdXVsS0FJYnhGRllkODNVSzBPR2ZDMw?oc=5",
+   "source": "Vietnam.vn",
+   "published_at": "2026-12-23T16:26:06+00:00",
+   "collected_at": "2026-12-24T11:32:45+00:00",
+   "summary": "Melabur dalam infrastruktur AI: Kebimbangan tentang kekurangan dana dan kapasiti berlebihan. Vietnam.vn",
+   "keywords": "infrastruktur ai,kapasiti",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
   },
   {
    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity - Tom's Hardware",
@@ -526,6 +750,20 @@
    "published_at": "2026-12-23T14:29:00+00:00",
    "collected_at": "2026-12-23T17:23:01+00:00",
    "summary": "FPS vs. VRT: Which AI Infrastructure Stock Has an Edge Right Now? TradingView",
+   "keywords": "ai infrastructure",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "FPS vs. VRT: Which AI Infrastructure Stock Has an Edge Right Now? - Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1BJOGgxN1E1YkJjMjU4enJzWTlqWWF4dUdSNW9JUmpBSXFMaDNxQVFmUG1IVmVVU2l5eTdBZkN2Tmk1ZHNmaEFXNU9oNDQtbVVXclIxQlZlSVdtb3kzdjh2U3NsZG5UdlduVlAwTjIxQkhFVTN6Y19oal8tb1ZaTUlkdGZzdGN6X1ZRT1FSbDFUejZLVHc?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-23T14:29:00+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "FPS vs. VRT: Which AI Infrastructure Stock Has an Edge Right Now? Nasdaq",
    "keywords": "ai infrastructure",
    "score": 2.0,
    "read": 0,
@@ -868,6 +1106,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "zh"
+  },
+  {
+   "title": "How big is Texas’ data center boom? Officials still aren’t sure. - The Texas Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkxFVkhuV1JkTW1OV252QjFaUjAtM0JuWHhlWFp0LTlRR21KaEVuVFY3T0IzQ3M1UTF1NEFNLXRCMW1nVWg4QnN2VlhYN3VkZnNGTGk1YUxDaVJBVlAtbTJRYTJ1bTFhdUItUGdya0xlLU5DVlRwZkozQUkxZ3NzRHNNMmRRSV9YR2c?oc=5",
+   "source": "The Texas Tribune",
+   "published_at": "2026-12-23T11:00:00+00:00",
+   "collected_at": "2026-12-24T11:32:33+00:00",
+   "summary": "How big is Texas’ data center boom? Officials still aren’t sure. The Texas Tribune",
+   "keywords": "data center",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
   },
   {
    "title": "CBH Engineering menang kontrak pencawang voltan tinggi pusat data bernilai RM95.17 juta - DagangNews",
@@ -1232,6 +1484,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "Lonjakan pusat data dorong pelaburan baharu dalam sektor utiliti - HLIB - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEJfanpuVFdGUXlGSVNud3h3Xzd5NFVMOVNJMVBTSnNOQVJSMndCVFhTeDl2amdpSHFzTU9QRE1iV1ZPM0JqcmpiV1YtUW45VU5RSTB6bnpLMVk1WGR6aVM4OHRIbnJXR1VLUzR0WEpLcTg4SkFscEZybUFIRlJGNV9ONzlRYTlsRDFsSEFJZllBME9JSE12T0UwZkJlSGNrdEtKMUNVR3ptMTFPdlpv?oc=5",
+   "source": "Newswav",
+   "published_at": "2026-12-23T03:08:49+00:00",
+   "collected_at": "2026-12-24T11:32:44+00:00",
+   "summary": "Lonjakan pusat data dorong pelaburan baharu dalam sektor utiliti - HLIB Newswav",
+   "keywords": "pusat data,pelaburan",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
   },
   {
    "title": "Lonjakan pusat data dorong pelaburan baharu dalam sektor utiliti - HLIB - DagangNews",
@@ -2242,6 +2508,20 @@
    "language": "en"
   },
   {
+   "title": "JS Solar sells vacant factory in Shah Alam - The Edge Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQ1FsclFYbkpmRHV3WEJoUGRsN21hV0JtMlR4UVN4a2EzQ0xHbEVKVzkwd0lqUGxHZ1RtUzdJNXQxQTJRbjJDLTlLdjVBcU9H?oc=5",
+   "source": "The Edge Malaysia",
+   "published_at": "2026-12-22T12:02:30+00:00",
+   "collected_at": "2026-12-24T11:32:09+00:00",
+   "summary": "JS Solar sells vacant factory in Shah Alam The Edge Malaysia",
+   "keywords": "malaysia,solar",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "en"
+  },
+  {
    "title": "柔坐拥全国数据中心逾六成容量 - 南洋地产",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTXltOTUzaWZ2VFhtSG0tR2JUeS11THpLdFhNN0FtRE5rNDY1MUtLSlg3eTAxc1pHNjZhQ1ViV1VWeUxOUW0tT2RSWkxBRVF0QUh4X2xNVWk1VWlPckV6UW5fTjdxM0VzZUVITV8yN0gyOVNPSEdqc1l0cEhqd25LSUUzZXRmX2ZEdkdfQTR0NEVTSVNfalFKamR4T1FNQjBwX1hEYzNZbW5qSEdCcWIxUUpOaE5MU1NOTld3VzBORFMzX3VmRmJvTU1vM0dDOXRlQVZFc3QzREtxRk1rVXY5VElxOFVZSnlWQjhHMkRocUJpV3lXM2RMMTRHLW4yQmVLY1pLdG5B?oc=5",
    "source": "南洋地产",
@@ -2354,6 +2634,34 @@
    "language": "en"
   },
   {
+   "title": "What critical national infrastructure status means for UK data centres - Data Centre Solutions",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFFwM0V4ejcybUFoWl92WXRMRnRzQjdGZ3h3aEZUZ0poeXNvMjlUTVR4YzMwMENwaVZPWkNNelUzampXcVpIZmxVVnF6UGFIQWptMkE1Vk1WMi13UER1ODJ5UlE0MFAxRVNGaHBQeVpyVmZxNG1RRFV3U1FQckZNeHhPaE5LakdJODFXdzMwZXZTOXlGdHV6MXR1VUN3dTdEQkxEbnR3TFV4SC0tNzVB?oc=5",
+   "source": "Data Centre Solutions",
+   "published_at": "2026-12-22T09:11:27+00:00",
+   "collected_at": "2026-12-24T11:32:33+00:00",
+   "summary": "What critical national infrastructure status means for UK data centres Data Centre Solutions",
+   "keywords": "data centre",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Three Key Trends Shaping Fuel Cells for Data Center Power - IDTechEx",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdm1VZllKMXExbE9tZWlISmhseU1WanhLWUoyNERIRTBUaW9SQU5oRDVqcGJ0RWRQTERkWGl3MDYtakdlZnFWbHcweXd0MzZncmZlU09sdVhTdktPbTRDNW5rb2VjYmt0Qy1jOGQ1Ylg1R3hkb1BHUVo2WnJXdGFHU2lSTWlPRDJhQWN4WF9oWTVSSEZrWDhQanJjWEZhcWt6YWdPeHRDZkczSl9y?oc=5",
+   "source": "IDTechEx",
+   "published_at": "2026-12-22T09:06:00+00:00",
+   "collected_at": "2026-12-24T11:32:33+00:00",
+   "summary": "Three Key Trends Shaping Fuel Cells for Data Center Power IDTechEx",
+   "keywords": "data center,power",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "Amazon bets on nuclear power: The next war for AI data centers has reached the power grid - Longbridge",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJNzJRUUZLZTg5bnM0UVV5OXJtR1dtM05uMjNQS2d6cEt4aDRxb3I1TzZneXdiRVBwd0htb2VfczBwTVJVYm1iejJtcFpGa3NHQVgw?oc=5",
    "source": "Longbridge",
@@ -2450,6 +2758,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "Perlumbaan untuk menarik generasi FDI seterusnya: Apakah peluang yang ditawarkan oleh pembukaan pusat data? - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOakJoQ25rMXRGakJtRHFmNThfYnRDaVl5MGlwZWFhdkJlUVUtdGxHdlc1MnlVdW1SdnhQMXctX0ZLaHN3amwzSF9YWW9MaWFBbExvSVlwMy14blZzNWEzY1ZmYnpnWHIzdGZYUkdaRzI2aDk2eVRVd0NSODBBeW1yaVFPMXJpc3dXT1E?oc=5",
+   "source": "Vietnam.vn",
+   "published_at": "2026-12-22T08:00:00+00:00",
+   "collected_at": "2026-12-24T11:32:45+00:00",
+   "summary": "Perlumbaan untuk menarik generasi FDI seterusnya: Apakah peluang yang ditawarkan oleh pembukaan pusat data? Vietnam.vn",
+   "keywords": "pusat data",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
   },
   {
    "title": "Warren's AI Data Center Power Tax Could Hit 1 GW Site for $1.75B a Year - BigGo Finance",
@@ -19238,6 +19560,20 @@
    "language": "en"
   },
   {
+   "title": "MSFusion tiada kelulusan kendali pusat data di Malaysia selepas disenarai hitam Amerika Syarikat, kata MITI - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTBJb2MwVmw2N0o3alNkNXNaeHVuM1RnNjhUN2JVdENxYVlqQXdJRGdBWFY0ajB2QWlTci1mWkM1Um0tY0dFOGtTNkstNmlSVGtFcGVWREpyWGhjS0dtYmxYZTlNNFdneEZudW1SWGhlOUhwZzVpMU5GNDlyWWZEbC1jeGFmclFzLXZNQUVESFRUZ3cyclhtUklISkktZ0FUUzhKT2pqcm1zNDlZQ2Z6SUkxWXZVVlk?oc=5",
+   "source": "Newswav",
+   "published_at": "2026-12-11T07:06:25+00:00",
+   "collected_at": "2026-12-24T11:32:44+00:00",
+   "summary": "MSFusion tiada kelulusan kendali pusat data di Malaysia selepas disenarai hitam Amerika Syarikat, kata MITI Newswav",
+   "keywords": "malaysia,pusat data",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "ms"
+  },
+  {
    "title": "MSFusion tiada kelulusan kendali pusat data di Malaysia selepas disenarai hitam Amerika Syarikat, kata MITI - DagangNews",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVEVnQUNvTmZvSUZKcUpoMWgtVWdWM3U2MFhIOE13dEF0SXlVbkdYQl9HNUM0OWp0ZkwzTXZseldLbTNfeDV3YjF5dnVGU2RpYjM4ZHZpMDI0aElvbmFKdXQtbk9STTNZbXlJLU1QUzlnc3otNFpKNE1kOW1iS3ByNUZzRmFPcXJWaEdkaHJ5Z1JEcC1JVmlXUEhLWkQzNnBZR1pHTXpQVVdaLXJQc0E0YWJGd2hhcEJoS0t0VmZHajRJZmJYUkpBcTJwNzRwSFgyc3pQbUIxZkRjTE1FaFpuWXM3Mmx0X0ROckVJ?oc=5",
    "source": "DagangNews",
@@ -25140,6 +25476,20 @@
    "summary": "Data centres seek 150% of UK’s peak winter electricity demand Engineering and Technology Magazine",
    "keywords": "electricity",
    "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix - Webull",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4RUJSZzhQV0Qzc0szeG0xQXBVWTh4VzlIaE1kaVY0MklTX0Z2dTZYYTBkNFduZGxkZkI5M0ZlRVlxa2lTLTVyM0pxQ28xNm5Kcm10TEVGcVI?oc=5",
+   "source": "Webull",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix Webull",
+   "keywords": "ai infrastructure,energy",
+   "score": 4.0,
    "read": 0,
    "notified": 0,
    "topic": "ai",
@@ -37018,6 +37368,20 @@
    "language": "ms"
   },
   {
+   "title": "Axe Compute's Georgia GPU cluster enters service under US$352.6M five-year contract - Mugglehead Investment Magazine",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONnlicU1TSW12eDBuWWJaM1AyNVRvMmd5dFlxdllhN1lHcXphQUxsQmJyeUV4N0pyUU5GR0RwTzBzRWFyLU9aMzlfdzg0UW5vc3R0cnNPd3lyZlM3LUltMG5KQ1BKck5qSXJnSGE2V3RUdERoRk50UjVhNU9OWkkzZ2MyNDliZGc?oc=5",
+   "source": "Mugglehead Investment Magazine",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "collected_at": "2026-12-24T11:32:32+00:00",
+   "summary": "Axe Compute's Georgia GPU cluster enters service under US$352.6M five-year contract Mugglehead Investment Magazine",
+   "keywords": "compute,gpu,investment,contract",
+   "score": 6.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "Ross Gerber Calls Bloom Energy ‘Critical’ as Elon Musk Targets 10 GW for SpaceX’s AI Ambitions - Benzinga",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRlI4YXp1ZjFQTmhlMkRsZi1tTUlVSlhpNzRSOGJhaHBDMjZNb2xSS0lNZmtPSXFzSjRYUldxbVViRE1MZHBMaGNjcm1IYmpSSTRiQnBGSy1wZEY0NTV1ak04LTFlMFlNdVp0SGpDVlhsQ051ekxka2ZCNWxuWGQ0cmc0d2NXS3B0Z1BYbllaQURUOTdOcXZUdEcxNW94YjZfRi1URFF1T1BtWFNGQ1l5VWwzUXIwY09McWxsQy15NDRMWGJETGU2bnVLQ1ZnUGF6OHo0S2laSlU0NFRjcFI4OEdzbE56MFZyQmk2TEtsVnlzSzc4ZVNfZFE3RWVkLXpXZXFzTmNNWQ?oc=5",
    "source": "Benzinga",
@@ -48734,6 +49098,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "zh"
+  },
+  {
+   "title": "TNB Prioritises Protecting Biodiversity As Part of Energy Transition - BernamaBiz",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNzBrLW9rY3lqUHBxT2Z2M2p1aTZXMTgyR1hDZ2Jac21EMk84NWdmam5MbGtLUXo3Q3VTLUR0eUZwZzhfaE9VZGZubjNERWJfc1pHcw?oc=5",
+   "source": "BernamaBiz",
+   "published_at": "2026-11-26T08:00:00+00:00",
+   "collected_at": "2026-12-24T11:32:08+00:00",
+   "summary": "TNB Prioritises Protecting Biodiversity As Part of Energy Transition BernamaBiz",
+   "keywords": "tnb,energy transition",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "en"
   },
   {
    "title": "Anthropic and the AI power boom: Defiance Investments sees infrastructure opportunities - Proactive financial news",
@@ -213598,6 +213976,20 @@
    "notified": 0,
    "topic": "solar",
    "language": "zh"
+  },
+  {
+   "title": "Net-metered rooftop PV on the rise in Malaysia - pv magazine Global",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGxTWG16cmF0dks3VWdVV2RJSVVTNmNweWtPTm5uUzd0Y3VPT1ZUUWx2a2ZMTEV4V2Z3Rmp6cWYtUjJrandrc2gyZVZLN0dRYTNwVWhNSTZmTzlnQmx2N2pZVlVoX3NoUEtSYVkxNlBISFhmX2tUOFlrZW5zX2FGdkQ5SzI1X1hWSlpFSi1vbw?oc=5",
+   "source": "pv magazine Global",
+   "published_at": "2020-01-06T08:00:00+00:00",
+   "collected_at": "2026-12-24T11:32:08+00:00",
+   "summary": "Net-metered rooftop PV on the rise in Malaysia pv magazine Global",
+   "keywords": "malaysia,pv,rooftop",
+   "score": 8.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "en"
   },
   {
    "title": "吉大型太阳光伏电站 国能：完成84% | 北马 | 地方 - 马来西亚东方日报",
