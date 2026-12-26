@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-26T13:12:43+00:00",
+ "generated_at": "2026-12-26T18:09:11+00:00",
  "articles": [
+  {
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "IEEE Spectrum AI",
+   "published_at": "2026-12-26T15:00:02+00:00",
+   "collected_at": "2026-12-26T18:08:55+00:00",
+   "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devic",
+   "keywords": "power,energy",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Rising AI demand drives up US data centres' electricity, water needs - The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQU4zTGhGaHFwSWhHNWhIbm1CaFMtdFlXYlRyU3pTc3RTUDFONG1aV3hxNzM3U2RRVW54Q1loUVFPU0tHU0xGeEo2LXYzOUVBa1lYN09YeWl0T0s4QkRpdHJXRXE3N0REVzhEcHJpTDBxT1QwUjVTT3Nob3pIR29JU1lDRWltN19WRjdtLU5EUzdST3BTTDFMX3VLQUE0UWs2RWVTck9n?oc=5",
+   "source": "The Express Tribune",
+   "published_at": "2026-12-26T14:25:18+00:00",
+   "collected_at": "2026-12-26T18:08:53+00:00",
+   "summary": "Rising AI demand drives up US data centres' electricity, water needs The Express Tribune",
+   "keywords": "electricity",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
   {
    "title": "Rising AI demand drives up US data centers’ electricity, water needs - Anadolu Ajansı",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3JHNEl0eFRnN3lLaGdRYUJTM1lTakxXcFdJdGpEaWl0NlpZR1A3ZDF2bzZZWXZReEhTem9MaDBDXzNmUHVkNFBEU0Y0ZllVYUZGZnVacURia1RKV09qVGlkR1M2b3ZlN3ZuYzBEakxHdW5nSkU4QklxbzBzYnhwczFLcHM3b3BVZ252bDRCSzhJY2xIUkdhZkNjREVuQ28tY3ZYci1xM0s4T0tf?oc=5",
@@ -140,6 +168,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "zh"
+  },
+  {
+   "title": "China plans controls for solar, battery output capacity in 2027 - The Edge Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00c1hxci1wbWJPc2Jwemx6UE9ueUhyUS00VFNkemRrMUVueEhDeUMtQ0REdmUyMWZ2eUtyX25OVTRKcHBiazBRc0d2SVlOZkIx?oc=5",
+   "source": "The Edge Malaysia",
+   "published_at": "2026-12-26T04:46:44+00:00",
+   "collected_at": "2026-12-26T18:08:25+00:00",
+   "summary": "China plans controls for solar, battery output capacity in 2027 The Edge Malaysia",
+   "keywords": "malaysia,solar",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "en"
   },
   {
    "title": "What does Global Infrastructure Partners own? Gatwick, data centers and US power companies - Nacionale",
@@ -338,6 +380,20 @@
    "language": "en"
   },
   {
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027 - IEEE Spectrum",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GMG1MUF83ZzljV3JZNFA0TFY5UlUyQUw5cUk0YzF4bms1YlNwNlZIenZKNWFFSVQyOVhyWndNZlk2b1lPSDFKWld3X3JZQWF1YWw4?oc=5",
+   "source": "IEEE Spectrum",
+   "published_at": "2026-12-25T08:00:00+00:00",
+   "collected_at": "2026-12-26T18:08:53+00:00",
+   "summary": "Power-Hungry Data Centers Welcome Analog Chips in 2027 IEEE Spectrum",
+   "keywords": "power",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
    "title": "Masayoshi Son's $669 Billion AI Bet Wavers as SB Energy IPO Delay Raises Funding Red Flags - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUDViaE1Zc3M0cE9RcFZ1ay10YlJQLVppMHdQZkZIOHExUHlvZDdrN0x5SzFNdGlNZWJHNlNLNE5CRl9MdVRfdDZEU3RNSUhVMWphUlk4NXR6ZWhXdXZmdTFHdTd4SHpDVURCZDdlcG9NZDQtZFE?oc=5",
    "source": "BigGo Finance",
@@ -346,6 +402,20 @@
    "summary": "Masayoshi Son's $669 Billion AI Bet Wavers as SB Energy IPO Delay Raises Funding Red Flags BigGo Finance",
    "keywords": "energy,funding",
    "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "Global Data Center Power Supply Market: $219.1bn by 2032, 14.8% CAGR - Longbridge",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zelVUSmxEbUJ5M0JDUDdOM2xuRUF2SmFrNVVZUmF5TnBONzExOUhzd0NfdWxJTVhSSXgxUlFIOE5Wal9mZ2h1Z1NjMFZVNEFWeHFN?oc=5",
+   "source": "Longbridge",
+   "published_at": "2026-12-25T07:15:57+00:00",
+   "collected_at": "2026-12-26T18:08:53+00:00",
+   "summary": "Global Data Center Power Supply Market: $219.1bn by 2032, 14.8% CAGR Longbridge",
+   "keywords": "data center,power",
+   "score": 4.0,
    "read": 0,
    "notified": 0,
    "topic": "ai",
@@ -69622,6 +69692,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "Parkland Group Perkukuh Sektor Tenaga Boleh Baharu Susulan Kelulusan IPO Bursa Malaysia - Berita Harian",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUxqaEE0Mk1ybTJWUmpSbHdnLVIzRkZzaUFseVBUM0Jyc2JHbmJjZXRMd3RiR0FkcW80RlpVcmVfcFJ2N0Q5ZXpIUk5vSjlPME5oN2pZbzA0WWNqRjNCcG9Pb0tlY1BnSEpSMnNzdjNKMFZjSjhoNDBNU1o5ZEtqb2lpT0hTdVhjWlN3Y0JXYVRvaVczUDVxaTlabXV1OUxqYnlmWTU2eXlPMEZqbTR4VTFDazluZk9pRmFiN2hlMXlRTTZOaGNFMWRGRQ?oc=5",
+   "source": "Berita Harian",
+   "published_at": "2026-11-17T17:26:56+00:00",
+   "collected_at": "2026-12-26T18:08:43+00:00",
+   "summary": "Parkland Group Perkukuh Sektor Tenaga Boleh Baharu Susulan Kelulusan IPO Bursa Malaysia Berita Harian",
+   "keywords": "malaysia,tenaga boleh baharu",
+   "score": 5.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "ms"
   },
   {
    "title": "150MW data center project planned in Haifa, Israel",
@@ -194420,6 +194504,20 @@
    "language": "zh"
   },
   {
+   "title": "增长1%GDP飙105亿 云计算政策料创千亿经济价值 - e南洋",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OTHJVWDdvLVJFNEl1TFdjMWh6ZDIxVjJPN2VGYlJhSzBlUVJDWUdkeWlpMDN0RkF6MVRvTE9VWWpmVXNfN3Y5ZUxIMUZtSHBNaDJlQldjN3dyZzZXT3h5MkZn?oc=5",
+   "source": "e南洋",
+   "published_at": "2025-08-13T07:00:00+00:00",
+   "collected_at": "2026-12-26T18:09:00+00:00",
+   "summary": "增长1%GDP飙105亿 云计算政策料创千亿经济价值 e南洋",
+   "keywords": "云计算,政策",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
+  },
+  {
    "title": "US$548mil deals ignite Malaysia’s first 24/7 solar power plant in Sarawak - Digital News Asia",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk5fbEh6N0JXNzc4eG8tbjI1YlNXTEhuWEVZaHZBY0pVU3N6RUtWRXFQa3Z1TG95SUJzcnhLRVUxSlhmTXdlVGZMMVB6QWFOWlBmdEFfRjUzMFhrWVVPNjNTX2VOdjB6dmoyaDlLTVJjQ1Y4bGdiMWtBdnprRGJzZWlKNGRvdVJpQ1g5Q0R5RllxMk9ub0VDb1FINHQ3blk0V05EbVZ3ekRZQlI2?oc=5",
    "source": "Digital News Asia",
@@ -208880,6 +208978,20 @@
    "notified": 0,
    "topic": "solar",
    "language": "en"
+  },
+  {
+   "title": "中国最大光伏企业 18亿令吉扩大在马来西亚投资 - 东盟头条",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uZXFWVEVyeS1uVzJyQmJMaGFiakVobGFVdUthRXpwV3N6LUdERjJDaWdLZnpJazZjQ2ZxUy01V0J0dldhRnRRR2RR?oc=5",
+   "source": "东盟头条",
+   "published_at": "2023-10-19T07:00:00+00:00",
+   "collected_at": "2026-12-26T18:08:33+00:00",
+   "summary": "中国最大光伏企业 18亿令吉扩大在马来西亚投资 东盟头条",
+   "keywords": "马来西亚,令吉,光伏,投资",
+   "score": 9.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "solar",
+   "language": "zh"
   },
   {
    "title": "China’s LONGi to build three solar panel factories in Malaysia - Investment Monitor",
