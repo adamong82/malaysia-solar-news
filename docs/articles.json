@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:09:11+00:00",
+ "generated_at": "2026-12-26T21:55:22+00:00",
  "articles": [
   {
    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -618,6 +618,20 @@
    "language": "en"
   },
   {
+   "title": "新增AI算力格局生变！英伟达仅占28%，定制AI芯片占比超50% - 芯智讯",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QZFViS1hGRlBrOWRaazdrc2JUOS1Pb0xpeE9qS3FRQzdVYV9nLWo1cHA0Zm9CS0kwR0J6VnFlQk52QjUy?oc=5",
+   "source": "芯智讯",
+   "published_at": "2026-12-25T01:12:45+00:00",
+   "collected_at": "2026-12-26T21:55:11+00:00",
+   "summary": "新增AI算力格局生变！英伟达仅占28%，定制AI芯片占比超50% 芯智讯",
+   "keywords": "算力,英伟达",
+   "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
+  },
+  {
    "title": "America's AI boom could trigger a massive gas power expansion - TechRadar",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ1hpckluWlp3RUlpUGVVT3lCWFhraHhzdkZUXy14YWFfMnRpUTN4N1dySk13LVJCalRYS0hwQWVkenZramZ3MzVsMjRIRkM1bVlNX3dBZGFuNGVMSmlRbXY0dDFQc3YwWVFLUF9xbDhUZ0gzZlBFczRocnUtN19ZYVRPYU40by1pS1BmY194VmxaZ09EeThZT3NudUtNaU1FTndKLTcxdWxDQlJpbDYxdWwta0F1RzYtRTlKVUl5Qm80a2QwUk9xUXE5eGx3M0M1QlRUckFjWmRLTUNvRWxaMkxHMW1OQQ?oc=5",
    "source": "TechRadar",
@@ -834,6 +848,20 @@
    "published_at": "2026-12-24T15:28:03+00:00",
    "collected_at": "2026-12-24T18:47:58+00:00",
    "summary": "AI, Energy, and Carbon Management: Rethinking the Physical Infrastructure of the Digital Economy Cincinnati Enquirer",
+   "keywords": "energy",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "AI, Energy, and Carbon Management: Rethinking the Physical Infrastructure of the Digital Economy - Akron Beacon Journal",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYWZDUEpFN0pzaDNVRFpJdkFhemRMRW1aaDNHcjNuaWNMQmNhcTBfWUtzcjNwc2JJbFphV2gtOGNPNmZiSGVSV2IxbnlSZnVFZXY2OE5Tb3RtZGZyYjF5Vk41b0M5MmVCM2xHQ1pSMlVLdFZFekxBTnJnenRMQmZPYXI5ek5CZGZtQ1hrVU1BVXRwZ2VQZFpkZjFjdGFhaThNVGVSclJzMFRsUjFnd2M1OXkzc2JQd3VMSHh4NDlkU1FXUUowU0ZScHpLamZST0ZSX2FpWjFwcU9ZNjdZZHFnT25GQlZ6UQ?oc=5",
+   "source": "Akron Beacon Journal",
+   "published_at": "2026-12-24T15:20:02+00:00",
+   "collected_at": "2026-12-26T21:55:05+00:00",
+   "summary": "AI, Energy, and Carbon Management: Rethinking the Physical Infrastructure of the Digital Economy Akron Beacon Journal",
    "keywords": "energy",
    "score": 2.0,
    "read": 0,
@@ -3384,6 +3412,20 @@
    "summary": "Homeowners sued after refusing to allow data center power lines on their land The Independent",
    "keywords": "data center,power",
    "score": 4.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "en"
+  },
+  {
+   "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates - Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVWk4SkhWUHNZQjhWR2w5SHJfZkxYb045WmRKQTN5bUloaUt1NXhwa0Izdk9EQThzcWFuSFk5R2ZsWGZGTjNEbk5ySHktdmktdXBNa3VBanBLRFhISlVlcmU4U3Jpd3Fyc1FwcHR6TnZaOXk0aFp4VkNTMGNjQlktenRtV2FZVS1saWF6d3pkRE1LVGxUMmkxSDRFY1ZCUzN4VHc2TGQ5LVEtUzBMbXF3Y1RiQlowN1cwQkRCcVhhQWdGQmcwMXhjNVpWYUlxZGc?oc=5",
+   "source": "Data Center Dynamics",
+   "published_at": "2026-12-22T14:54:46+00:00",
+   "collected_at": "2026-12-26T21:55:06+00:00",
+   "summary": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates Data Center Dynamics",
+   "keywords": "data center,nuclear,capacity,expansion",
+   "score": 6.0,
    "read": 0,
    "notified": 0,
    "topic": "ai",
@@ -47740,6 +47782,20 @@
    "notified": 0,
    "topic": "ai",
    "language": "en"
+  },
+  {
+   "title": "英伟达要求合作伙伴暂停向东南亚发货 - 华尔街日报中文网",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHJxdG9zSTAxMkowNk5kRDFrRnlaQ0c1aTdtMHRJV2VDNUhFdUt5TFFNSnhxdDY5MW1zeVNaek5tMjVHbDQ0VUhsR3ZEYzB5YWJZUmszVnJWQzk3cVYxRktXZ1EwemM4akltMnJzcTFtdVNoOXNyd1hVWDhhT2lKMW9wak5pZVduYTRrQVlvdHJUN0lGVGdxX2xJOA?oc=5",
+   "source": "华尔街日报中文网",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "collected_at": "2026-12-26T21:55:11+00:00",
+   "summary": "英伟达要求合作伙伴暂停向东南亚发货 华尔街日报中文网",
+   "keywords": "英伟达",
+   "score": 2.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
+   "language": "zh"
   },
   {
    "title": "MB nafi pusat data bakal cetus krisis air di Johor - MalaysiaGazette",
@@ -187109,6 +187165,20 @@
    "read": 0,
    "notified": 0,
    "topic": "solar",
+   "language": "ms"
+  },
+  {
+   "title": "MIDA Sasar Potensi Pelaburan Meluas Selain Pusat Data Pada 2026 - Bernama",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZVdTSGJOZ1RaMnctZ2N2ajhaTVFxS1NkbmdaTzM1TXMxTFd3X19aYWFtdWd0d21lM3l2V3NRTDl4anJyakJhTlpuY0RmMGhvODdacQ?oc=5",
+   "source": "Bernama",
+   "published_at": "2026-01-13T08:00:00+00:00",
+   "collected_at": "2026-12-26T21:55:20+00:00",
+   "summary": "MIDA Sasar Potensi Pelaburan Meluas Selain Pusat Data Pada 2026 Bernama",
+   "keywords": "pusat data,pelaburan",
+   "score": 3.0,
+   "read": 0,
+   "notified": 0,
+   "topic": "ai",
    "language": "ms"
   },
   {
